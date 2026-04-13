@@ -13,6 +13,14 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+## Running the Conformal Grid Test
+
+```bash
+python -m scripts.conformal_grid
+```
+
+Output images are saved to `output/` (gitignored).
+
 ## Rules
 
 - No nested `for` loops over pixel arrays.
