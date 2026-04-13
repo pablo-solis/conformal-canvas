@@ -25,5 +25,8 @@ env/
 *.swp
 *.swo
 
+# Generated output
+research/output/
+
 # Build artifacts
 *.log
